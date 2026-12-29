@@ -1,0 +1,296 @@
+
+<html>
+<head>
+<title>II BSC IT Timetable</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg,#e0c3fc,#8ec5fc);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.heading {
+    text-align: center;
+    color: white;
+    background: linear-gradient(90deg,#31106b,#a020a0);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #777;
+}
+
+.heading h1 {
+    font-size: 27px;
+}
+
+.heading h2 {
+    color: #ffe66d;
+}
+
+.details {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: collapse;
+    background: white;
+    margin: 25px auto;
+    border: 4px solid #542078;
+    box-shadow: 0 5px 15px #888;
+}
+
+th,td {
+    border: 2px solid #8e44ad;
+    padding: 13px 10px;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+th {
+    background: #542078;
+    color: white;
+}
+
+.day {
+    background: #e84393;
+    color: white;
+}
+
+.timing-row td {
+    background: #dcd6f7;
+    color: #542078;
+}
+
+.os { background: #ffcdd2; }
+.tamil { background: #fff59d; }
+.english { background: #80deea; }
+.web { background: #b39ddb; }
+.linux { background: #a5d6a7; }
+.iot { background: #ffccbc; }
+.vac { background: #f8bbd0; }
+.lab { background: #ce93d8; }
+
+.break {
+    background: #ff9800;
+    color: white;
+}
+
+.lunch {
+    background: #29b6f6;
+    color: white;
+}
+
+.nap {
+    background: #8bc34a;
+    color: white;
+}
+
+.subject-heading {
+    text-align: center;
+    background: linear-gradient(90deg,#542078,#a020a0);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.definitions {
+    background: white;
+    border: 3px solid #8e44ad;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px #aaa;
+}
+
+.definitions ol {
+    padding-left: 35px;
+}
+
+.definitions li {
+    padding: 10px 5px;
+    font-size: 14px;
+    white-space: nowrap;
+    border-bottom: 1px solid #ddd;
+}
+
+.definitions b {
+    color: #8e44ad;
+}
+
+.footer {
+    text-align: center;
+    color: #542078;
+    font-weight: bold;
+    padding: 20px;
+    background: #f3e5f5;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="heading">
+
+<h1>SASURIE COLLEGE OF ARTS & SCIENCE</h1>
+<h2>VIJAYAMANGALAM, TIRUPUR</h2>
+
+<hr>
+
+<h2>CLASS TIME TABLE</h2>
+<h2>II BSC IT</h2>
+
+<div class="details">
+Batch : 2025 - 2028 <br>
+Academic Year : 2026 - 2027
+</div>
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<tr>
+<th rowspan="2">DAY</th>
+<th>HOUR 1</th>
+<th>HOUR 2</th>
+<th class="break">BREAK</th>
+<th>HOUR 3</th>
+<th>HOUR 4</th>
+<th class="lunch">LUNCH</th>
+<th>HOUR 5</th>
+<th class="nap">POWER NAP</th>
+<th>HOUR 6</th>
+<th class="break">BREAK</th>
+<th>HOUR 7</th>
+</tr>
+
+<tr class="timing-row">
+<td>9:00 - 9:45 AM</td>
+<td>9:45 - 10:30 AM</td>
+<td class="break">10:30 - 10:45 AM</td>
+<td>10:45 - 11:30 AM</td>
+<td>11:30 - 12:15 PM</td>
+<td class="lunch">12:15 - 1:15 PM</td>
+<td>1:15 - 2:00 PM</td>
+<td class="nap">2:00 - 2:15 PM</td>
+<td>2:15 - 3:00 PM</td>
+<td class="break">3:00 - 3:15 PM</td>
+<td>3:15 - 4:00 PM</td>
+</tr>
+
+<tr>
+<th class="day">MONDAY</th>
+<td class="os">OS</td>
+<td class="tamil">TAMIL</td>
+<td class="break" rowspan="5">REFRESHMENT BREAK</td>
+<td class="english">ENGLISH</td>
+<td class="web">WEB</td>
+<td class="lunch" rowspan="5">LUNCH TIME</td>
+<td class="linux">LINUX</td>
+<td class="nap" rowspan="5">RELAXATION TIME</td>
+<td class="iot">IOT</td>
+<td class="break" rowspan="5">REFRESHMENT BREAK</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">TUESDAY</th>
+<td class="tamil">TAMIL</td>
+<td class="os">OS</td>
+<td class="english">ENGLISH</td>
+<td class="lab">WEB-LAB</td>
+<td class="lab">WEB-LAB</td>
+<td class="lab">WEB-LAB</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">WEDNESDAY</th>
+<td class="lab">LINUX-LAB</td>
+<td class="lab">LINUX-LAB</td>
+<td class="linux">LINUX</td>
+<td class="iot">IOT</td>
+<td class="tamil">TAMIL</td>
+<td class="iot">IOT</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">THURSDAY</th>
+<td class="os">OS</td>
+<td class="linux">LINUX</td>
+<td class="iot">IOT</td>
+<td class="linux">LINUX</td>
+<td class="english">ENGLISH</td>
+<td class="tamil">TAMIL</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">FRIDAY</th>
+<td class="english">ENGLISH</td>
+<td class="os">OS</td>
+<td class="tamil">TAMIL</td>
+<td class="linux">LINUX</td>
+<td class="iot">IOT</td>
+<td class="tamil">TAMIL</td>
+<td class="vac">VAC</td>
+</tr>
+
+</table>
+</div>
+
+<div class="definitions">
+
+<h2 class="subject-heading">
+SUBJECT ABBREVIATIONS & DEFINITIONS
+</h2>
+
+<ol>
+
+<li><b>OS - Operating System:</b> System software that manages computer hardware and software resources. | <b>Staff:</b> Mr. Arunraj Sir</li>
+
+<li><b>IOT - Internet of Things:</b> Network of physical devices connected to the internet to collect and exchange data. | <b>Staff:</b> Mrs. Abirami Mam</li>
+
+<li><b>WEB - Web Application Development:</b> Process of creating websites and web-based applications. | <b>Staff:</b> Mr. Jagadeesan Sir</li>
+
+<li><b>WEB-LAB - Web Application Development Lab:</b> Practical sessions for designing and developing websites. | <b>Staff:</b> Mr. Jagadeesan Sir</li>
+
+<li><b>LINUX - Linux:</b> Open-source operating system used to manage computer hardware and software. | <b>Staff:</b> Mr. Arunraj Sir</li>
+
+<li><b>LINUX-LAB - Linux and Shell Programming Lab:</b> Practical sessions for learning Linux commands and shell scripts. | <b>Staff:</b> Mr. Arunraj Sir</li>
+
+<li><b>TAMIL:</b> Tamil Language. | <b>Staff:</b> Mrs. Latha Mam</li>
+
+<li><b>ENGLISH:</b> English Language. | <b>Staff:</b> Mrs. Krishnapriya Mam</li>
+
+<li><b>VAC - Value Added Course:</b> Course designed to provide additional knowledge and practical skills.</li>
+
+</ol>
+</div>
+
+<div class="footer">
+
+SASURIE COLLEGE OF ARTS & SCIENCE
+<br><br>
+II BSC IT | 2026 - 2027
+
+</div>
+
+</body>
+</html>
